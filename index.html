@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>cardFA — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #085a3f;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0a0a0c;
+        --card: #16161a;
+        --text: #f9fafb;
+        --muted: #9ca3af;
+        --accent: #34d399;
+        --border: #27272a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+    }
+    .brand {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin: 0 0 6px;
+    }
+    .brand span { color: var(--accent); }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 22px;
+    }
+    .lang-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .lang-tabs button {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-tabs button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    h2 {
+      font-size: 16px;
+      margin: 22px 0 6px;
+    }
+    p {
+      margin: 0 0 12px;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .hidden { display: none; }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1 class="brand">card<span>FA</span></h1>
+    <p class="meta">Gizlilik Politikası &amp; Privacy Policy · Son Güncelleme / Last Updated: 2026</p>
+
+    <div class="lang-tabs">
+      <button id="btn-tr" class="active" onclick="setLang('tr')">Türkçe</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <div id="content-tr">
+      <h2>1. Veriler Yalnızca Cihazında Saklanır</h2>
+      <p>cardFA; kredi kartı özetlerini, harcamalarını, taksitlerini, aboneliklerini ve bütçe hedeflerini yalnızca kendi cihazının yerel depolama alanında saklar. Hiçbir finansal kaydın, kart bilgin veya içe aktardığın PDF/CSV ekstre dosyan dış sunuculara gönderilmez.</p>
+
+      <h2>2. Hesap, İzleme ve Reklam Yoktur</h2>
+      <p>Uygulama kullanıcı hesabı oluşturmanı istemez, üçüncü taraf reklam veya analitik takipçileri içermez ve kişisel verilerini hiçbir kurum ya da kişiyle paylaşmaz.</p>
+
+      <h2>3. Güvenlik, Bildirimler ve Döviz Kurları</h2>
+      <p>PIN kilidi ve Face ID / Touch ID doğrulaması tamamen cihazının işletim sistemi güvenliği içinde çalışır; uygulama biyometrik verilerine erişemez. Ödeme hatırlatıcıları cihaz içi yerel bildirim olarak planlanır. İsteğe bağlı canlı döviz kuru yenileme özelliği yalnızca anonim kur verisi çeker ve kişisel bilgi iletmez.</p>
+
+      <h2>4. Uygulama İçi Satın Almalar</h2>
+      <p>Ömür boyu lisans satın almaları ve satın alma geri yükleme işlemleri doğrudan Apple App Store veya Google Play ödeme altyapısı üzerinden güvenli biçimde yürütülür. Ödeme veya kart bilgilerin geliştirici tarafından görülmez ve saklanmaz.</p>
+
+      <h2>5. Tam Veri Kontrolü ve Silme</h2>
+      <p>Uygulama içindeki Ayarlar bölümünden tüm verilerini istediğin zaman JSON dosyası olarak yedekleyebilir veya tek dokunuşla cihazından kalıcı olarak silebilirsin. Uygulamayı cihazından kaldırdığında yerel verilerin de silinir.</p>
+
+      <h2>6. İletişim</h2>
+      <p>Gizlilik politikası veya uygulama ile ilgili her türlü soru ve talebin için geliştiriciyle doğrudan iletişime geçebilirsin:</p>
+      <p><strong>Fatih Kozak</strong> · <a href="mailto:fatih.kozak@icloud.com">fatih.kozak@icloud.com</a></p>
+    </div>
+
+    <div id="content-en" class="hidden">
+      <h2>1. 100% On-Device Storage</h2>
+      <p>cardFA stores your credit card summaries, transactions, installments, subscriptions, and budget goals strictly in local on-device storage. None of your financial records, card details, or imported PDF/CSV statements are ever uploaded to external servers.</p>
+
+      <h2>2. Zero Accounts, Tracking, or Ads</h2>
+      <p>cardFA does not require account registration, contains no third-party advertising or analytics SDKs, and never sells or shares personal data with any third party.</p>
+
+      <h2>3. Security, Notifications &amp; Exchange Rates</h2>
+      <p>PIN lock and Face ID / Touch ID operate exclusively within your device operating system; the app never accesses biometric data. Payment reminders are scheduled locally on your device. Optional live exchange-rate refreshes fetch anonymous public rates without transmitting personal information.</p>
+
+      <h2>4. In-App Purchases</h2>
+      <p>Lifetime license purchases and purchase restorations are processed securely by Apple App Store or Google Play. Payment details are never visible to or stored by the developer.</p>
+
+      <h2>5. Full Data Ownership &amp; Deletion</h2>
+      <p>You can export a complete JSON backup or permanently erase all locally stored data at any time from Settings. Uninstalling the app also removes all locally stored data from your device.</p>
+
+      <h2>6. Contact</h2>
+      <p>For any questions or requests regarding this privacy policy or the application, please contact the developer directly:</p>
+      <p><strong>Fatih Kozak</strong> · <a href="mailto:fatih.kozak@icloud.com">fatih.kozak@icloud.com</a></p>
+    </div>
+
+    <footer>© 2026 Fatih Kozak · cardFA</footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-tr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
